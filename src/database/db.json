@@ -1,0 +1,86 @@
+{
+  "admins": [
+    {
+      "id": "9350",
+      "name": "sri",
+      "email": "sri@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "b9f8",
+      "name": "praveen",
+      "email": "praveens00711@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "d2d9",
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "cf0a",
+      "name": "Praveen V",
+      "email": "praveens00711@gmail.com",
+      "password": "praveen11"
+    },
+    {
+      "id": "261c",
+      "name": "Praveen V",
+      "email": "sri@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "cf90",
+      "name": "nivi",
+      "email": "n@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "e1ef",
+      "name": "Praveen V",
+      "email": "praveens00711@gmail.com",
+      "password": "praveen11"
+    },
+    {
+      "id": "d195",
+      "name": "Greeshma Dinnepati",
+      "email": "greeshmakokkanti@gmail.com",
+      "password": "Greeshma@1304"
+    }
+  ],
+  "books": [
+    {
+      "id": "4",
+      "bname": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "relese_year": 1960,
+      "bimage": "https://books.google.com/books/content?id=PGR2AwAAQBAJ&printsec=frontcover&img=1&zoom=1"
+    },
+    {
+      "id": "8",
+      "bname": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "genre": "Finance",
+      "relese_year": 1997,
+      "bimage": "https://books.google.com/books/content?id=1k2AEAAAQBAJ&printsec=frontcover&img=1&zoom=1"
+    },
+    {
+      "id": "9",
+      "bname": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "genre": "Psychological Thriller",
+      "relese_year": 2019,
+      "bimage": "https://books.google.com/books/content?id=dYs7DwAAQBAJ&printsec=frontcover&img=1&zoom=1"
+    },
+    {
+      "id": "a92d",
+      "bname": "God father",
+      "author": "David",
+      "genre": "Comady",
+      "relese_year": "1982",
+      "bimage": "https://i.etsystatic.com/36466740/r/il/17d1ee/5285180887/il_1080xN.5285180887_7np1.jpg"
+    }
+  ]
+}

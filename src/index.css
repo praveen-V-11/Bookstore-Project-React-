@@ -1,0 +1,92 @@
+.form-login{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    height: 350px;
+    width: 30%;
+    padding-top: 10px;
+    margin-top: 10px;
+    box-shadow:  0 0 20px gray  ;
+}
+ .form-login p.btn{
+    margin-top: 3px;
+    margin-left: 40%;
+}
+.form-login p {
+    margin-left: 23%;
+    margin-top: 2%;
+}
+.form-signup{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    height: 430px;
+    width: 30%;
+    padding-top: 10px;
+    margin-top: 10px;
+    box-shadow:  0px 0px 20px  gray  ;
+}
+.form-signup p{
+    margin-left: 23%;
+    margin-top: 2%;
+}
+.viewAllProducts{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.viewAllProducts2{
+    height: 500px;
+    width: 30%;
+    border: 1px solid black;
+    color: black;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: block;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0px 0px 10px ;
+}
+.viewAllProducts2 img{
+    height: 300px;
+    width: 400px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.Single-book{
+    height: 550px;
+    width: 40%;
+    background-color: beige;
+    margin-left: 30%;
+    margin-top:3%;
+    border-radius: 20px;
+}
+.Add-books{
+    height: 85vh;
+}
+.add-book-form{
+    border: 1px solid black;
+    width: 35%;
+    height: 480px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px    ;
+}
+.add-book-form input{
+    width: 83%;
+    height: 40px;
+    margin-left: 8%;
+    margin-top: 3px;
+    border-radius: 5px;
+    padding: 5px;
+}
+.add-book-form button{
+    margin-top: 4%;
+    
+}
